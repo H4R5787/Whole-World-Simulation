@@ -1,0 +1,6 @@
+{
+  "name": "Whole-World Simulation",
+  "description": "Interactive research website for Limits and Possibilities of Whole-World Simulation by Harsh Vishwakarma, exploring chaos, predictability horizons, ensemble forecasting, multiscale closures, and physical limits of computation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
